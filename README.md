@@ -50,4 +50,4 @@ wird von jedem Spiel eingebunden statt dupliziert – siehe unten.
 - Theme-Einstellung über `localStorage`
 
 ## Lizenz
-Privates Projekt – frei zur eigenen Nutzung und Anpassung.
+[MIT](LICENSE)
