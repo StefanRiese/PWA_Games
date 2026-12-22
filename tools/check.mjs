@@ -128,7 +128,7 @@ if (process.argv.includes('--version-check')) {
   } catch {
     console.log('version check skipped: no previous commit available');
   }
-  const relevant = changed.filter(f => !/\.md$/.test(f) && !f.startsWith('tools/') && !f.startsWith('.github/'));
+  const relevant = changed.filter(f => !/\.md$/.test(f) && f !== 'LICENSE' && !f.startsWith('tools/') && !f.startsWith('.github/'));
   if (prev && relevant.length) {
     const cmp = (a, b) => { const x = a.split('.').map(Number), y = b.split('.').map(Number); return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; };
     if (!version || cmp(version, prev) <= 0) fail(`APP_VERSION ${version} not bumped above ${prev} (changed: ${relevant.join(', ')})`);
